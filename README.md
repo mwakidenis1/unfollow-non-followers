@@ -2,7 +2,7 @@
 <h1 align="center"> 𝐔𝐍𝐅𝐎𝐋𝐋𝐎𝐖𝐄𝐑 </h1>
 
 - **Be petty:** run a GitHub Actions workflow that automatically unfollows anyone in your following who doesn't follow you back.
-
+ 
 
 <details>
 <summary>NOTICE!!! (TAP TO READ)</summary>
