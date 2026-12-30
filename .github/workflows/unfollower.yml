@@ -44,4 +44,4 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: |
           python main.py ${{ secrets.GH_TOKEN }}
-        shell: bash -l {0}
+        shell: bash -l

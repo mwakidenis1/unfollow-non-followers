@@ -31,12 +31,12 @@ def get_github_data(url, headers):
             url = None
     return results
 
-try:
-    token = sys.argv[1] if sys.argv else None
-except (KeyError, IndexError):
-    token = None
+token = sys.argv[1] if len(sys.argv) > 1 else None
 
-headers = {"Authorization": f"token {token}"}
+headers = {
+    "Authorization": f"Bearer {token}",
+    "Accept": "application/vnd.github.v3+json"
+}
 
 # Get list of users you follow
 following_url = "https://api.github.com/user/following"
