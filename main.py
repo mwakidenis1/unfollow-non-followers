@@ -14,6 +14,7 @@
 # You should have received a copy of the GNU General Public License along
 # with this program; if not, write to the Free Software Foundation, Inc.,
 # 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+import os
 import sys
 import requests
 
@@ -31,7 +32,7 @@ def get_github_data(url, headers):
             url = None
     return results
 
-token = sys.argv[1] if len(sys.argv) > 1 else None
+token = os.environ.get("GH_TOKEN") or (sys.argv[1] if len(sys.argv) > 1 else None)
 
 headers = {
     "Authorization": f"Bearer {token}",
